@@ -1,0 +1,13 @@
+import React, { StrictMode } from 'react';
+import  ReactDOM  from 'react-dom/client';
+import { MantineProvider } from '@mantine/core'; // ✅ Import Mantine provider
+import App from './App.tsx';
+
+ReactDOM.createRoot(document.getElementById('root')!).render(
+//createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <MantineProvider >
+  <App/>
+    </MantineProvider>
+  </StrictMode>
+);
