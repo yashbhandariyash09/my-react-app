@@ -3,6 +3,7 @@ import '@mantine/core/styles.css';
 import '@mantine/dates/styles.css';
 import '@mantine/core/styles/AppShell.css';
 import '@mantine/core/styles/Stepper.css';
+import '@mantine/dropzone/styles.css';
 import { useForm } from '@mantine/form';
 import {
   TextInput,
@@ -12,8 +13,10 @@ import {
   Title,
   Notification,
 } from '@mantine/core';
+import UserSetting from './Pages/UserSetting';
 import FormApp from './Pages/form';
-//import Demo from './Pages/login';
+import Demo from './Pages/Demo';
+import Table from './Pages/Table';
 
 function App() {
   const form = useForm({
@@ -34,9 +37,12 @@ function App() {
 
 
   return (
-  
+  <>
    <FormApp/>
- 
+  <Demo/>
+<UserSetting/>
+<Table/>
+</>
   );
 }
 
